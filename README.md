@@ -129,6 +129,47 @@ Modern full-stack CV (`cv kimi.pdf`) and developer portfolio that synchronizes d
 
 ---
 
+## 🏛️ Project Management & Institutional Delivery
+
+Real-world institutional web systems delivered for partner schools in Cimanggis, Depok — led end-to-end as **Project Manager** *(requirements gathering, ERD/UML & Figma alignment, team coordination, QA testing, handover manual, and school staff training)*:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🏫 Sistem Inventaris — SMPIT At-Taufiq Cimanggis
+
+<p>
+  <img src="https://img.shields.io/badge/ROLE-PROJECT_MANAGER-6366F1?style=flat-square" alt="Project Manager" />
+  <img src="https://img.shields.io/badge/REPO-PRIVATE_PARTNER-475569?style=flat-square&logo=github&logoColor=white" alt="Private Partner Repo" />
+</p>
+
+School asset & facility reporting platform with **5-role RBAC** (Yayasan, Principal, Admin, Facility Staff, Teachers) managing **479+ school assets**. Covers room/building inventory, photo-backed damage reports, technician repair tracking, weekly inspection checklists, Recharts analytics, CSV export, audit trails, and official handover documentation.
+
+**Repo**: `iiiikimii/Sistem_Inventaris` *(Private)*  
+**Stack**: `React 19` `Vite` `Tailwind CSS` `Recharts` `Node.js` `Express 5` `MySQL` `JWT / RBAC` `ExcelJS`
+
+</td>
+    <td width="50%" valign="top">
+
+### 📋 Sistem Pelanggaran — SDIT At-Taufiq Cimanggis
+
+<p>
+  <img src="https://img.shields.io/badge/ROLE-PROJECT_MANAGER-14B8A6?style=flat-square" alt="Project Manager" />
+  <img src="https://img.shields.io/badge/REPO-PRIVATE_PARTNER-475569?style=flat-square&logo=github&logoColor=white" alt="Private Partner Repo" />
+</p>
+
+Real-time student discipline & achievement monitoring system connecting **5 roles** (Admin, Principal, Homeroom Teacher, Teachers, Parents) across **17 database tables** and **68 official school rules** with a 200-point merit model, escalation workflows, automated **WhatsApp Gateway** parent notifications, and **140+ automated tests**.
+
+**Repo**: `iiiikimii/Sistem_Pelanggaran` *(Private)*  
+**Stack**: `React` `Vite` `GSAP` `Node.js` `Express` `MySQL` `WhatsApp Gateway` `JWT / RBAC` `ExcelJS`
+
+</td>
+  </tr>
+</table>
+
+---
+
 ## 🚀 More Featured Projects
 
 <table>
@@ -329,7 +370,11 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
 | [**dasar_JavaScript**](https://github.com/iiiikimii/dasar_JavaScript) | JavaScript | Core JavaScript fundamentals & scripting exercises |
 
 #### 🔒 Private Repositories (4)
-> Includes confidential partner deliverables (such as school management systems for **SMPIT & SDIT At Taufiq**), private backend services, and in-progress prototypes.
+| Repository | Role | Stack | Description |
+| :--- | :---: | :--- | :--- |
+| **Sistem_Inventaris** *(Private)* | Project Manager | React 19, Express 5, MySQL, Tailwind | School inventory & facility reporting platform for **SMPIT At-Taufiq Cimanggis** (5-role RBAC, 479+ assets) |
+| **Sistem_Pelanggaran** *(Private)* | Project Manager | React, Express, MySQL, WhatsApp Gateway | Student discipline & achievement system for **SDIT At-Taufiq Cimanggis** (5 roles, 68 rules, 140+ tests) |
+| **2 Other Private Repos** *(Private)* | Developer | Full-Stack / Internal | Private backend services and in-progress prototypes |
 
 </details>
 
@@ -368,8 +413,8 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
 
 | Role | Project / Organization | Period | Focus |
 | :--- | :--- | :---: | :--- |
-| **Project Manager** | Inventory & Facility Reporting System — *SMPIT At Taufiq* | Nov – Dec 2026 | Stakeholder alignment, Figma UI/UX prototyping, milestone & delivery management |
-| **Project Manager** | Student Violation Monitoring System — *SDIT At Taufiq* | Nov – Dec 2026 | System workflow modeling (ERD, UML Use Case & Activity), team coordination |
+| **Project Manager** | Sistem Inventaris & Pelaporan Sarpras — *SMPIT At-Taufiq Cimanggis* | Nov – Dec 2026 | Led delivery of 5-role RBAC web platform (479+ assets), Figma UI/UX, QA & school handover manual |
+| **Project Manager** | Sistem Kedisiplinan & Pelanggaran Siswa — *SDIT At-Taufiq Cimanggis* | Nov – Dec 2026 | Directed 5-role monitoring platform (68 rules, WhatsApp Gateway, 140+ tests), ERD/UML & staff training |
 | **ML & Full-Stack Builder** | IDX Stock Forecasting & CryptoWeb Terminals | 2026 | RNN forecasting on 167 IDX stocks, Rust serverless Indodax analytics on Vercel |
 | **IoT & Backend Developer** | RFIDxIoT Attendance System | Apr – Jun 2026 | ESP32 + RFID RC522 hardware integration, Node.js API & live monitoring dashboard |
 | **Automation Bot Developer** | *PT. Selawe Labs* | Oct 2024 – Jan 2025 | Multi-account automation engine, cookie session auth & automated PDF proof reporting |
