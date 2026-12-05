@@ -1,0 +1,39 @@
+<svg width="1200" height="90" viewBox="0 0 1200 90" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="footerWave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#0E7490" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="footerWave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="90" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <path fill="url(#footerWave1)" opacity="0.45">
+      <animate
+        attributeName="d"
+        dur="15s"
+        repeatCount="indefinite"
+        values="M0,44 C260,12 520,74 820,40 C1000,20 1110,48 1200,36 L1200,90 L0,90 Z;
+                M0,36 C280,68 540,16 840,48 C1020,66 1120,24 1200,42 L1200,90 L0,90 Z;
+                M0,44 C260,12 520,74 820,40 C1000,20 1110,48 1200,36 L1200,90 L0,90 Z"
+      />
+    </path>
+    <path fill="url(#footerWave2)" opacity="0.4">
+      <animate
+        attributeName="d"
+        dur="19s"
+        repeatCount="indefinite"
+        values="M0,56 C240,78 540,26 840,58 C1030,76 1130,44 1200,52 L1200,90 L0,90 Z;
+                M0,48 C300,24 580,78 860,46 C1040,28 1130,64 1200,56 L1200,90 L0,90 Z;
+                M0,56 C240,78 540,26 840,58 C1030,76 1130,44 1200,52 L1200,90 L0,90 Z"
+      />
+    </path>
+  </g>
+</svg>

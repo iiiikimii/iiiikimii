@@ -1,10 +1,6 @@
-<!-- Animated Waving Hero Banner -->
+<!-- Animated Hero Banner (Self-Hosted SVG) -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:0E7490,100:22D3EE&height=210&section=header&text=Kimi%20Bashori&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Informatics%20Student%20%C2%B7%20Full-Stack%2C%20AI%20%26%20IoT%20Engineer%20%C2%B7%20Project%20Manager&descAlignY=60&descSize=16&animation=fadeIn"
-    alt="Kimi Bashori Header Banner"
-    width="100%"
-  />
+  <img src="./assets/banner.svg" alt="Kimi Bashori Banner" width="100%" />
 </p>
 
 <!-- Dynamic Typing Intro -->
@@ -39,24 +35,14 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Kimi Sholihudin Sha Jahan Bashori** (**Kimi Bashori**), a 7th-semester **Informatics student at Gunadarma University** based in Depok, West Java, Indonesia.
+I'm **Kimi Bashori**, a 7th-semester **Informatics student at Gunadarma University** (Depok, Indonesia) who builds practical end-to-end software—spanning **FinTech AI forecasting, Rust-powered real-time crypto apps, full-stack web platforms, and ESP32 IoT systems**.
 
-I enjoy engineering end-to-end systems that bridge real-world problems and modern software—from **Deep Learning stock forecasting** and **Rust-powered real-time crypto terminals** to **ESP32 RFID IoT hardware**, **automation pipelines**, and **full-stack web platforms**. Beyond coding, I also lead software delivery as a **Project Manager** for school partner systems.
-
-```yaml
-kimi:
-  role:       "Full-Stack, AI & IoT Developer · Technical Project Manager"
-  education:  "S1 Informatics (7th Semester) @ Gunadarma University"
-  location:   "Depok, West Java, Indonesia"
-  github:     "35 Repositories (31 Public · 4 Private)"
-  live_apps:
-    - name:   "Prediksi Saham BEI (IDX)"
-      url:    "https://prediksi-saham.vercel.app"
-    - name:   "IndodaxPulse CryptoWeb"
-      url:    "https://crypto-web-swart.vercel.app"
-  next_ship:  "Web Portfolio & Real-Time GitHub CV (web-porto — staging)"
-  status:     "Open to internships, freelance & engineering collaborations"
-```
+- 🎓 **Education**: S1 Informatics (7th Semester) — *Gunadarma University*
+- 🚀 **Flagship Live Apps**: [Prediksi Saham BEI (IDX)](https://prediksi-saham.vercel.app) & [IndodaxPulse CryptoWeb](https://crypto-web-swart.vercel.app)
+- 🛠️ **Next Release**: [web-porto](https://github.com/iiiikimii/web-porto) — interactive CV & real-time GitHub-synced portfolio *(deployment coming soon)*
+- 🧭 **Core Focus**: Full-Stack Engineering (`React`, `TypeScript`, `Node.js`, `Rust`), Deep Learning (`RNN`, `LLM`, `CV`), IoT (`ESP32`, `RFID`, `MQTT`), & Project Management
+- 📦 **GitHub Footprint**: **35 repositories** (**31 public · 4 private**) covering production web apps, AI/ML labs, IoT hardware, and partner school systems
+- 🤝 **Open To**: Internships, freelance builds, and engineering collaborations
 
 ---
 
@@ -390,72 +376,6 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
 
 ---
 
-## 📊 GitHub Analytics & Activity
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iiiikimii&theme=tokyonight"
-    alt="GitHub Profile Details"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iiiikimii&theme=tokyonight"
-    alt="GitHub Stats"
-    height="175"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iiiikimii&theme=tokyonight"
-    alt="Repos per Language"
-    height="175"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iiiikimii&theme=tokyonight"
-    alt="Most Commit Language"
-    height="175"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iiiikimii&theme=tokyonight&utcOffset=7"
-    alt="Productive Time WIB"
-    height="175"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=iiiikimii&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8"
-    alt="GitHub Streak"
-  />
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/iiiikimii/iiiikimii/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/iiiikimii/iiiikimii/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Grid Snake Animation"
-      src="https://raw.githubusercontent.com/iiiikimii/iiiikimii/output/github-contribution-grid-snake-dark.svg"
-    />
-  </picture>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
@@ -477,11 +397,7 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
   <i>"Build things. Break things. Learn from both."</i> ✨
 </p>
 
-<!-- Animated Waving Footer -->
+<!-- Animated Footer Wave (Self-Hosted SVG) -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,55:0E7490,100:0B1120&height=110&section=footer"
-    alt="Footer Wave"
-    width="100%"
-  />
+  <img src="./assets/footer.svg" alt="Footer Wave" width="100%" />
 </p>
