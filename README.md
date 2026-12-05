@@ -19,8 +19,8 @@
   <a href="https://crypto-web-swart.vercel.app">
     <img src="https://img.shields.io/badge/LIVE_APP-IndodaxPulse_Crypto-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live CryptoWeb" />
   </a>
-  <a href="https://github.com/iiiikimii/web-porto">
-    <img src="https://img.shields.io/badge/PORTFOLIO_%26_CV-Deploy_Soon-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio CV Repo" />
+  <a href="https://web-porto-henna-eta.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE_APP-Portfolio_%26_CV-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio and CV" />
   </a>
 </p>
 
@@ -38,8 +38,7 @@
 I'm **Kimi Bashori**, a 7th-semester **Informatics student at Gunadarma University** (Depok, Indonesia) who builds practical end-to-end software—spanning **FinTech AI forecasting, Rust-powered real-time crypto apps, full-stack web platforms, and ESP32 IoT systems**.
 
 - 🎓 **Education**: S1 Informatics (7th Semester) — *Gunadarma University*
-- 🚀 **Flagship Live Apps**: [Prediksi Saham BEI (IDX)](https://prediksi-saham.vercel.app) & [IndodaxPulse CryptoWeb](https://crypto-web-swart.vercel.app)
-- 🛠️ **Next Release**: [web-porto](https://github.com/iiiikimii/web-porto) — interactive CV & real-time GitHub-synced portfolio *(deployment coming soon)*
+- 🚀 **Flagship Live Apps**: [Prediksi Saham BEI (IDX)](https://prediksi-saham.vercel.app), [IndodaxPulse CryptoWeb](https://crypto-web-swart.vercel.app), & [Web Portfolio / Interactive CV](https://web-porto-henna-eta.vercel.app)
 - 🧭 **Core Focus**: Full-Stack Engineering (`React`, `TypeScript`, `Node.js`, `Rust`), Deep Learning (`RNN`, `LLM`, `CV`), IoT (`ESP32`, `RFID`, `MQTT`), & Project Management
 - 📦 **GitHub Footprint**: **35 repositories** (**31 public · 4 private**) covering production web apps, AI/ML labs, IoT hardware, and partner school systems
 - 🤝 **Open To**: Internships, freelance builds, and engineering collaborations
@@ -48,7 +47,7 @@ I'm **Kimi Bashori**, a 7th-semester **Informatics student at Gunadarma Universi
 
 ## 🏆 Flagship Spotlight
 
-My three flagship projects—two **live in production on Vercel**, and my interactive CV portfolio currently **staged for deployment**:
+My three flagship projects—all **live in production on Vercel**:
 
 <table>
   <tr>
@@ -107,20 +106,22 @@ Real-time crypto analysis, scalping, paper trading simulator, and official news 
 ### 🌐 Web Portfolio & Interactive CV (`web-porto`)
 
 <p>
-  <img src="https://img.shields.io/badge/STATUS-READY_%C2%B7_DEPLOYMENT_COMING_SOON-F59E0B?style=flat-square&logo=clockify&logoColor=white" alt="Deployment Coming Soon" />
+  <img src="https://img.shields.io/badge/STATUS-LIVE_ON_VERCEL-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live on Vercel" />
   <img src="https://img.shields.io/badge/REALTIME-SSE_%2B_GITHUB_WEBHOOKS-22D3EE?style=flat-square" alt="SSE + Webhooks" />
 </p>
 
 Modern full-stack CV (`cv kimi.pdf`) and developer portfolio that synchronizes dynamically with `@iiiikimii` in real time using **Server-Sent Events (SSE)**, **GitHub Webhooks**, and **ETag background polling**. Features a Bento Hero layout, Experience Timeline, Apps Showcase, Interactive Repo Modal, Skills Matrix, and Dark/Light theming.
 
 **Tech Stack**  
-`React` `Vite` `JavaScript` `Node.js` `Express` `Server-Sent Events (SSE)` `GitHub Webhooks` `CSS3`
+`React` `Vite` `JavaScript` `Node.js` `Express` `Server-Sent Events (SSE)` `GitHub Webhooks` `CSS3` `Vercel`
 
 <p>
+  <a href="https://web-porto-henna-eta.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Demo-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
   <a href="https://github.com/iiiikimii/web-porto">
     <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
   </a>
-  <img src="https://img.shields.io/badge/Live_Deploy-Coming_Soon-F59E0B?style=for-the-badge" alt="Deploy Coming Soon" />
 </p>
 
 </td>
@@ -323,7 +324,7 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
 | :--- | :--- | :---: | :--- |
 | [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | Python, RNN, Node.js, Express | 🟢 [Live](https://prediksi-saham.vercel.app) | Deep learning stock forecasting & intraday scalping terminal for 167 IDX stocks |
 | [**CryptoWeb**](https://github.com/iiiikimii/CryptoWeb) | Rust, TypeScript, React, Tailwind | 🟢 [Live](https://crypto-web-swart.vercel.app) | IndodaxPulse real-time crypto screener, scalping & news terminal (430+ IDR pairs) |
-| [**web-porto**](https://github.com/iiiikimii/web-porto) | React, Node.js, SSE, Webhooks | 🟡 Staging | Interactive CV & real-time GitHub-synced full-stack developer portfolio |
+| [**web-porto**](https://github.com/iiiikimii/web-porto) | React, Node.js, SSE, Webhooks | 🟢 [Live](https://web-porto-henna-eta.vercel.app) | Interactive CV & real-time GitHub-synced full-stack developer portfolio |
 
 #### 🌐 Full-Stack Web & Productivity Systems (9)
 | Repository | Primary Language | Description |
@@ -429,6 +430,9 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
   </a>
   <a href="mailto:kimibashori2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-kimibashori2006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://web-porto-henna-eta.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio_%26_CV-Live-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio and CV" />
   </a>
   <a href="https://prediksi-saham.vercel.app">
     <img src="https://img.shields.io/badge/IDX_Stock_AI-Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Prediksi Saham" />
