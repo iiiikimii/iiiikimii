@@ -110,9 +110,9 @@
     </g>
 
     <!-- Top-Right Handle Pill -->
-    <g transform="translate(1030, 26)">
-      <rect width="136" height="28" rx="14" fill="#0F172A" fill-opacity="0.82" stroke="#6366F1" stroke-opacity="0.38" />
-      <text x="68" y="18" text-anchor="middle" fill="#A5F3FC" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="600">@iiiikimii</text>
+    <g transform="translate(964, 26)">
+      <rect width="202" height="28" rx="14" fill="#0F172A" fill-opacity="0.82" stroke="#6366F1" stroke-opacity="0.38" />
+      <text x="101" y="18" text-anchor="middle" fill="#A5F3FC" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="600">kimi.dev · @iiiikimii</text>
     </g>
 
     <!-- Main Hero Title -->
@@ -125,7 +125,7 @@
 
     <!-- Hero Subtitle -->
     <text x="600" y="172" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.4">
-      Informatics Student  ·  Full-Stack, AI &amp; IoT Developer  ·  Project Manager
+      Informatics Student  ·  Rust, Full-Stack, AI &amp; IoT  ·  Project Manager
     </text>
   </g>
 

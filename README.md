@@ -6,21 +6,21 @@
 <!-- Dynamic Typing Intro -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=Building+Systems+from+RFID+Hardware+to+Deep+Learning;Full-Stack+Engineer+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Rust;AI+%26+FinTech+Builder+%C2%B7+RNN+Stock+%26+Real-Time+Crypto+Terminals;7th-Semester+Informatics+Student+%40+Gunadarma+University"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=860&lines=Building+Systems+from+RFID+Hardware%2C+Rust+APIs+%26+Deep+Learning;Full-Stack+%26+Rust+Engineer+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tokio+%2F+Axum;AI+%26+FinTech+Builder+%C2%B7+167+IDX+Stocks+%C2%B7+430%2B+Live+Crypto+Pairs;7th-Semester+Informatics+Student+%40+Gunadarma+University+%C2%B7+kimi.dev"
     alt="Typing introduction"
   />
 </p>
 
 <!-- Quick Action & Live Telemetry Badges -->
 <p align="center">
+  <a href="https://web-porto-henna-eta.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-kimi.dev_(CV)-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio and CV" />
+  </a>
   <a href="https://prediksi-saham.vercel.app">
     <img src="https://img.shields.io/badge/LIVE_APP-Prediksi_Saham_IDX-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Prediksi Saham" />
   </a>
   <a href="https://crypto-web-swart.vercel.app">
     <img src="https://img.shields.io/badge/LIVE_APP-IndodaxPulse_Crypto-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live CryptoWeb" />
-  </a>
-  <a href="https://web-porto-henna-eta.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE_APP-Portfolio_%26_CV-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio and CV" />
   </a>
 </p>
 
@@ -35,13 +35,23 @@
 
 ## 👨‍💻 About Me
 
-I'm **Kimi Bashori**, a 7th-semester **Informatics student at Gunadarma University** (Depok, Indonesia) who builds practical end-to-end software—spanning **FinTech AI forecasting, Rust-powered real-time crypto apps, full-stack web platforms, and ESP32 IoT systems**.
+I'm **Kimi Bashori** (**`kimi.dev`**), a 7th-semester **Informatics student at Gunadarma University** (Depok, West Java, Indonesia) building systems from **RFID hardware, Rust APIs, and deep learning**.
 
-- 🎓 **Education**: S1 Informatics (7th Semester) — *Gunadarma University*
-- 🚀 **Flagship Live Apps**: [Prediksi Saham BEI (IDX)](https://prediksi-saham.vercel.app), [IndodaxPulse CryptoWeb](https://crypto-web-swart.vercel.app), & [Web Portfolio / Interactive CV](https://web-porto-henna-eta.vercel.app)
-- 🧭 **Core Focus**: Full-Stack Engineering (`React`, `TypeScript`, `Node.js`, `Rust`), Deep Learning (`RNN`, `LLM`, `CV`), IoT (`ESP32`, `RFID`, `MQTT`), & Project Management
-- 📦 **GitHub Footprint**: **35 repositories** (**31 public · 4 private**) covering production web apps, AI/ML labs, IoT hardware, and partner school systems
+- 🎓 **Education**: S1 Informatics (7th Semester) — *Gunadarma University* *(2023 – Present)*
+- 🌐 **Interactive Portfolio & CV**: [web-porto-henna-eta.vercel.app](https://web-porto-henna-eta.vercel.app) *(Rust Serverless + React, synced live with GitHub)*
+- 🚀 **Flagship Live Apps**: [Prediksi Saham BEI (IDX)](https://prediksi-saham.vercel.app) · [IndodaxPulse CryptoWeb](https://crypto-web-swart.vercel.app) · [Portfolio & CV (`kimi.dev`)](https://web-porto-henna-eta.vercel.app)
+- 🧭 **Core Focus**: Rust Serverless (`Axum`, `Tokio`), Full-Stack Web (`React 19`, `TypeScript`, `Node.js`), Deep Learning (`RNN`, `LLM`, `CV`), IoT (`ESP32`, `RFID`, `MQTT`), & Project Management
+- 📦 **GitHub Footprint**: **35 repositories** (**31 public · 4 private**) covering production FinTech apps, AI/ML labs, IoT hardware, and partner school systems
 - 🤝 **Open To**: Internships, freelance builds, and engineering collaborations
+
+<table>
+  <tr>
+    <td align="center" width="25%"><b>📈 167</b><br /><sub>IDX issuers forecasted daily</sub></td>
+    <td align="center" width="25%"><b>🪙 430+</b><br /><sub>Live IDR pairs via Rust Serverless</sub></td>
+    <td align="center" width="25%"><b>🏫 479+</b><br /><sub>School assets in 5-role RBAC</sub></td>
+    <td align="center" width="25%"><b>✅ 140+</b><br /><sub>Automated tests in SDIT platform</sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -60,7 +70,7 @@ My three flagship projects—all **live in production on Vercel**:
   <img src="https://img.shields.io/badge/AI-RNN_Deep_Learning-6366F1?style=flat-square" alt="RNN Deep Learning" />
 </p>
 
-Deep Learning stock forecasting & technical confluence terminal covering **167 Indonesian Stock Exchange (BEI/IDX)** issuers. Supports both **Multi-Day Swing Trading** (`H+1` to `H+31`) and **5-Minute Intraday Scalping** (`+5m` to `+60m`) with exchange fee breakeven calculation and volume spike detection.
+Deep Learning stock forecasting & technical confluence terminal covering **167 Indonesian Stock Exchange (BEI/IDX)** issuers with **automated daily prediction updates**. Supports both **Multi-Day Swing Trading** (`H+1` to `H+31`) and **5-Minute Intraday Scalping** (`+5m` to `+60m`) with exchange fee breakeven calculation and volume spike detection.
 
 **Tech Stack**  
 `Python` `TensorFlow / Keras` `RNN` `Node.js` `Express` `Chart.js` `GSAP` `Lenis` `Vercel`
@@ -84,10 +94,10 @@ Deep Learning stock forecasting & technical confluence terminal covering **167 I
   <img src="https://img.shields.io/badge/BACKEND-RUST_SERVERLESS-EA580C?style=flat-square&logo=rust&logoColor=white" alt="Rust Serverless" />
 </p>
 
-Real-time crypto analysis, scalping, paper trading simulator, and official news terminal pulling **430+ live IDR coins** directly from Indodax with zero dummy data. Powered by a **Hybrid Serverless Clean Architecture**: native **Rust** Vercel Serverless Functions (`tokio` parallel engine + 7 technical indicators + Top 6 daily buy screener) and a sleek React + TypeScript UI.
+Real-time crypto analysis, scalping, paper trading simulator, and official news terminal pulling **430+ live IDR coins** directly from Indodax with zero dummy data. Powered by native **Rust** Vercel Serverless Functions (`tokio` parallel engine, **Multi-Timeframe Forecast Radar** on `15m/1H/4H` & `H+1`, confirmed closed-candle anti-repaint signals, Lock Position TP/SL tracker, and SWR CDN caching) with a sleek React + TypeScript UI.
 
 **Tech Stack**  
-`Rust` `TypeScript` `React` `Tailwind CSS` `Vite` `Lightweight Charts` `Vercel Serverless`
+`Rust` `Tokio` `TypeScript` `React` `Tailwind CSS` `Vite` `Lightweight Charts` `Vercel Serverless`
 
 <p>
   <a href="https://crypto-web-swart.vercel.app">
@@ -103,17 +113,18 @@ Real-time crypto analysis, scalping, paper trading simulator, and official news 
   <tr>
     <td colspan="2" valign="top">
 
-### 🌐 Web Portfolio & Interactive CV (`web-porto`)
+### 🌐 Interactive CV & Developer Portfolio (`web-porto` · `kimi.dev`)
 
 <p>
   <img src="https://img.shields.io/badge/STATUS-LIVE_ON_VERCEL-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live on Vercel" />
-  <img src="https://img.shields.io/badge/REALTIME-SSE_%2B_GITHUB_WEBHOOKS-22D3EE?style=flat-square" alt="SSE + Webhooks" />
+  <img src="https://img.shields.io/badge/BACKEND-RUST_AXUM_%2F_SERVERLESS-EA580C?style=flat-square&logo=rust&logoColor=white" alt="Rust Axum Serverless" />
+  <img src="https://img.shields.io/badge/DESIGN-SWISS_EDITORIAL-0F172A?style=flat-square" alt="Swiss Editorial Design" />
 </p>
 
-Modern full-stack CV (`cv kimi.pdf`) and developer portfolio that synchronizes dynamically with `@iiiikimii` in real time using **Server-Sent Events (SSE)**, **GitHub Webhooks**, and **ETag background polling**. Features a Bento Hero layout, Experience Timeline, Apps Showcase, Interactive Repo Modal, Skills Matrix, and Dark/Light theming.
+Full-stack interactive CV (`cv kimi.pdf`) and developer portfolio redesigned with a **clean Swiss/editorial monochrome aesthetic** (Dark/Light modes). Powered by a **Rust backend** (**Vercel Rust Serverless Functions** in production, **Axum + Tokio + SSE** locally with fetch timeouts & watchdog) that synchronizes live telemetry from `@iiiikimii` alongside curated institutional & flagship project showcases.
 
 **Tech Stack**  
-`React` `Vite` `JavaScript` `Node.js` `Express` `Server-Sent Events (SSE)` `GitHub Webhooks` `CSS3` `Vercel`
+`Rust` `Axum` `Tokio` `React` `Vite` `JavaScript` `SSE` `CSS3` `Vercel Serverless`
 
 <p>
   <a href="https://web-porto-henna-eta.vercel.app">
@@ -322,9 +333,9 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
 #### 🏆 Flagship Applications (3)
 | Repository | Stack | Status | Description |
 | :--- | :--- | :---: | :--- |
-| [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | Python, RNN, Node.js, Express | 🟢 [Live](https://prediksi-saham.vercel.app) | Deep learning stock forecasting & intraday scalping terminal for 167 IDX stocks |
-| [**CryptoWeb**](https://github.com/iiiikimii/CryptoWeb) | Rust, TypeScript, React, Tailwind | 🟢 [Live](https://crypto-web-swart.vercel.app) | IndodaxPulse real-time crypto screener, scalping & news terminal (430+ IDR pairs) |
-| [**web-porto**](https://github.com/iiiikimii/web-porto) | React, Node.js, SSE, Webhooks | 🟢 [Live](https://web-porto-henna-eta.vercel.app) | Interactive CV & real-time GitHub-synced full-stack developer portfolio |
+| [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | Python, RNN, Node.js, Express | 🟢 [Live](https://prediksi-saham.vercel.app) | Deep learning stock forecasting & intraday scalping terminal for 167 IDX stocks (daily auto-update) |
+| [**CryptoWeb**](https://github.com/iiiikimii/CryptoWeb) | Rust, Tokio, TypeScript, React | 🟢 [Live](https://crypto-web-swart.vercel.app) | IndodaxPulse real-time crypto screener, Forecast Radar, TP/SL tracker & news terminal (430+ IDR pairs) |
+| [**web-porto**](https://github.com/iiiikimii/web-porto) | Rust, Axum, React, Vite, Vercel | 🟢 [Live](https://web-porto-henna-eta.vercel.app) | Interactive CV & Swiss/editorial portfolio powered by Rust Serverless APIs & live GitHub sync |
 
 #### 🌐 Full-Stack Web & Productivity Systems (9)
 | Repository | Primary Language | Description |
@@ -398,12 +409,15 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,vercel,git,github,vscode,figma" alt="Databases and Tools" />
 </p>
 
-### IoT, Hardware & Design
+### Rust Ecosystem, IoT, Data Viz & Design
 <p>
+  <img src="https://img.shields.io/badge/Axum_%2F_Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Axum and Tokio" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
   <img src="https://img.shields.io/badge/RFID_RC522-143F66?style=for-the-badge&logoColor=white" alt="RFID RC522" />
-  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
+  <img src="https://img.shields.io/badge/WhatsApp_Gateway-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Gateway" />
+  <img src="https://img.shields.io/badge/Lightweight_Charts-131722?style=for-the-badge&logo=tradingview&logoColor=white" alt="Lightweight Charts" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 </p>
@@ -416,7 +430,7 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
 | :--- | :--- | :---: | :--- |
 | **Project Manager** | Sistem Inventaris & Pelaporan Sarpras — *SMPIT At-Taufiq Cimanggis* | Nov – Dec 2026 | Led delivery of 5-role RBAC web platform (479+ assets), Figma UI/UX, QA & school handover manual |
 | **Project Manager** | Sistem Kedisiplinan & Pelanggaran Siswa — *SDIT At-Taufiq Cimanggis* | Nov – Dec 2026 | Directed 5-role monitoring platform (68 rules, WhatsApp Gateway, 140+ tests), ERD/UML & staff training |
-| **ML & Full-Stack Builder** | IDX Stock Forecasting & CryptoWeb Terminals | 2026 | RNN forecasting on 167 IDX stocks, Rust serverless Indodax analytics on Vercel |
+| **ML & Rust Full-Stack Builder** | IDX Stock Forecasting, IndodaxPulse & `kimi.dev` Portfolio | 2026 | RNN forecasting on 167 IDX stocks, Rust Tokio/Axum serverless APIs on Vercel (430+ crypto pairs & live portfolio) |
 | **IoT & Backend Developer** | RFIDxIoT Attendance System | Apr – Jun 2026 | ESP32 + RFID RC522 hardware integration, Node.js API & live monitoring dashboard |
 | **Automation Bot Developer** | *PT. Selawe Labs* | Oct 2024 – Jan 2025 | Multi-account automation engine, cookie session auth & automated PDF proof reporting |
 
@@ -432,7 +446,7 @@ Operations & task management suite (`KimManage`) alongside digital forensics NIS
     <img src="https://img.shields.io/badge/Email-kimibashori2006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://web-porto-henna-eta.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio_%26_CV-Live-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio and CV" />
+    <img src="https://img.shields.io/badge/kimi.dev-Portfolio_%26_CV-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio and CV" />
   </a>
   <a href="https://prediksi-saham.vercel.app">
     <img src="https://img.shields.io/badge/IDX_Stock_AI-Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Prediksi Saham" />
