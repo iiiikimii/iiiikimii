@@ -496,10 +496,10 @@ Safe Windows NVMe SSD audit, TRIM health & cache-cleanup PowerShell toolkit with
 <!-- RECENT_ACTIVITY:START -->
 | Repository | Language | Access | Last Pushed |
 | :--- | :---: | :---: | :---: |
+| [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | `Jupyter Notebook` | 🟢 [Live](https://prediksi-saham.vercel.app) | `2026-12-21` |
 | [**editPDF**](https://github.com/iiiikimii/editPDF) | `JavaScript` | 🟢 [Live](https://edit-pdf-kappa.vercel.app) | `2026-12-21` |
 | [**CryptoWeb**](https://github.com/iiiikimii/CryptoWeb) | `TypeScript` | 🟢 [Live](https://crypto-web-swart.vercel.app) | `2026-12-19` |
 | [**cleanSSD**](https://github.com/iiiikimii/cleanSSD) | `PowerShell` | 📦 Source | `2026-12-19` |
-| [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | `Jupyter Notebook` | 🟢 [Live](https://prediksi-saham.vercel.app) | `2026-12-18` |
 | [**web-porto**](https://github.com/iiiikimii/web-porto) | `JavaScript` | 🟢 [Live](https://web-porto-henna-eta.vercel.app) | `2026-12-09` |
 | [**analisa_leksikal2**](https://github.com/iiiikimii/analisa_leksikal2) | `Python` | 📦 Source | `2026-12-02` |
 <!-- RECENT_ACTIVITY:END -->
