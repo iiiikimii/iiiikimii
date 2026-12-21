@@ -125,7 +125,7 @@
 
     <!-- Hero Subtitle -->
     <text x="600" y="172" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.4">
-      Informatics Student  ·  Rust, Full-Stack, AI &amp; IoT  ·  Project Manager
+      Informatics Student  ·  Rust, WebAssembly, Full-Stack &amp; AI  ·  Project Manager
     </text>
   </g>
 

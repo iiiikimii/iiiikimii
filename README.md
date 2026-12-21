@@ -28,7 +28,9 @@
 </p>
 
 <p align="center">
+  <!-- REPO_COUNT:START -->
   <img src="https://img.shields.io/badge/Repositories-37_(33_Public_%C2%B7_4_Private)-6366F1?style=for-the-badge&logo=git&logoColor=white" alt="Total Repositories" />
+<!-- REPO_COUNT:END -->
   <img src="https://img.shields.io/github/followers/iiiikimii?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=0D1117&color=22D3EE" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/iiiikimii?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=0D1117&color=38BDF8" alt="GitHub Stars" />
   <img src="https://komarev.com/ghpvc/?username=iiiikimii&label=Profile+Views&style=for-the-badge&color=22D3EE&labelColor=0D1117" alt="Profile Views" />
@@ -484,6 +486,23 @@ Safe Windows NVMe SSD audit, TRIM health & cache-cleanup PowerShell toolkit with
 | **ML & Rust Full-Stack Builder** | EditPDF (WASM), IndodaxPulse, IDX Stock AI & `kimi.dev` | 2026 | Shipped 4 live Vercel apps: Rust WASM PDF editor, Tokio/Axum crypto & portfolio APIs, RNN stock forecasting |
 | **IoT & Backend Developer** | RFIDxIoT Attendance System | Apr – Jun 2026 | ESP32 + RFID RC522 hardware integration, Node.js API & live monitoring dashboard |
 | **Automation Bot Developer** | *PT. Selawe Labs* | Oct 2024 – Jan 2025 | Multi-account automation engine, cookie session auth & automated PDF proof reporting |
+
+---
+
+## ⚡ Latest Repository Activity
+
+<sub>Auto-synced every 12 hours via GitHub Actions (`sync-activity.yml`):</sub>
+
+<!-- RECENT_ACTIVITY:START -->
+| Repository | Language | Access | Last Pushed |
+| :--- | :---: | :---: | :---: |
+| [**editPDF**](https://github.com/iiiikimii/editPDF) | `JavaScript` | 🟢 [Live](https://edit-pdf-kappa.vercel.app) | `2026-12-21` |
+| [**CryptoWeb**](https://github.com/iiiikimii/CryptoWeb) | `TypeScript` | 🟢 [Live](https://crypto-web-swart.vercel.app) | `2026-12-19` |
+| [**cleanSSD**](https://github.com/iiiikimii/cleanSSD) | `PowerShell` | 📦 Source | `2026-12-19` |
+| [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | `Jupyter Notebook` | 🟢 [Live](https://prediksi-saham.vercel.app) | `2026-12-18` |
+| [**web-porto**](https://github.com/iiiikimii/web-porto) | `JavaScript` | 🟢 [Live](https://web-porto-henna-eta.vercel.app) | `2026-12-09` |
+| [**analisa_leksikal2**](https://github.com/iiiikimii/analisa_leksikal2) | `Python` | 📦 Source | `2026-12-02` |
+<!-- RECENT_ACTIVITY:END -->
 
 ---
 
