@@ -1,0 +1,40 @@
+name: Sync Recent GitHub Activity
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Sync latest repositories into README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: iiiikimii
+          PRIVATE_REPO_COUNT: "4"
+        run: node scripts/sync-activity.mjs
+
+      - name: Commit and push if README changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "iiiikimii"
+            git config user.email "kimizangetsjr@gmail.com"
+            git add README.md
+            git commit -m "chore: sync latest repository activity"
+            git push
+          else
+            echo "No README changes to commit."
+          fi
