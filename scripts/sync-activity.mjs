@@ -50,9 +50,9 @@ async function main() {
   const recentRepos = repos
     .filter((r) => !r.fork && r.name.toLowerCase() !== USERNAME.toLowerCase())
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
-    .slice(0, 6);
+    .slice(0, 5);
 
-  const badgeHtml = `  <img src="https://img.shields.io/badge/Repositories-${totalCount}_(${publicCount}_Public_%C2%B7_${PRIVATE_REPO_COUNT}_Private)-6366F1?style=for-the-badge&logo=git&logoColor=white" alt="Total Repositories" />`;
+  const badgeHtml = `  <img src="https://img.shields.io/badge/Repositories-${totalCount}_(${publicCount}_Public_%C2%B7_${PRIVATE_REPO_COUNT}_Private)-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositories" />`;
 
   const rows = recentRepos.map((repo) => {
     const lang = repo.language || "Multi";
@@ -61,14 +61,14 @@ async function main() {
       repo.homepage &&
       repo.homepage.startsWith("https://") &&
       !repo.homepage.includes("game-hub-neon-five");
-    const status = hasLive
-      ? `🟢 [Live](${repo.homepage})`
-      : "📦 Source";
-    return `| [**${repo.name}**](${repo.html_url}) | \`${lang}\` | ${status} | \`${pushed}\` |`;
+    const access = hasLive
+      ? `[Live ↗](${repo.homepage})`
+      : "Source";
+    return `| [**${repo.name}**](${repo.html_url}) | \`${lang}\` | ${access} | \`${pushed}\` |`;
   });
 
   const tableMd = [
-    "| Repository | Language | Access | Last Pushed |",
+    "| Repository | Language | Link | Updated |",
     "| :--- | :---: | :---: | :---: |",
     ...rows,
   ].join("\n");
