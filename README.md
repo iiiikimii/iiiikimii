@@ -1,106 +1,90 @@
 <p align="center">
   <a href="https://web-porto-henna-eta.vercel.app">
-    <img src="./assets/banner.svg" alt="Kimi Bashori — kimi.dev" width="100%" />
+    <img src="./assets/banner.svg" alt="Kimi Bashori — Software Developer & Project Manager" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://web-porto-henna-eta.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio_%26_CV-kimi.dev-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio kimi.dev" />
+    <img src="https://img.shields.io/badge/Portfolio_%26_CV-kimi.dev-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio kimi.dev" />
   </a>
   <a href="mailto:kimibashori2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kimibashori2006%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <!-- REPO_COUNT:START -->
-  <img src="https://img.shields.io/badge/Repositories-38_(34_Public_%C2%B7_4_Private)-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repositories-38_(34_Public_%C2%B7_4_Private)-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 <!-- REPO_COUNT:END -->
 </p>
 
-<br />
-
-### About
-
-Seventh-semester Informatics student at **Gunadarma University** focused on building practical, production-ready software—spanning **Rust & WebAssembly tools**, **real-time FinTech apps**, **IoT systems**, and **institutional web platforms**.
-
-I prefer letting shipped work speak for itself: **4 live web apps on Vercel**, **2 production school systems delivered end-to-end as Project Manager**, and active engineering across **38 repositories**.
+<p align="center">
+  Informatics student at <b>Gunadarma University</b> who builds practical web apps, AI tools, and school management systems.<br />
+  I focus on shipping clean products that people can open and use right away.
+</p>
 
 ---
 
-### Selected Live Work
+### ✨ Featured Live Apps
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>EditPDF</b> · <sub>Rust WASM PDF Studio</sub><br /><br />
-      Browser-first Adobe Acrobat alternative with an in-browser Rust + WebAssembly PDF engine, direct canvas editing, and <code>.docx</code> ↔ PDF conversion.<br /><br />
-      <sub><code>Rust</code> · <code>WebAssembly</code> · <code>Next.js 15</code> · <code>TypeScript</code></sub><br /><br />
-      <a href="https://edit-pdf-kappa.vercel.app"><b>Live App ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/iiiikimii/editPDF">Source</a>
+      <h4>📄 EditPDF</h4>
+      Free online PDF editor &amp; Word-to-PDF converter that runs fast directly in your browser.<br /><br />
+      <a href="https://edit-pdf-kappa.vercel.app"><img src="https://img.shields.io/badge/Open_App-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Open EditPDF" /></a>
+      <a href="https://github.com/iiiikimii/editPDF"><img src="https://img.shields.io/badge/Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="EditPDF Code" /></a>
     </td>
     <td width="50%" valign="top">
-      <b>IndodaxPulse</b> · <sub>Real-Time Crypto Terminal</sub><br /><br />
-      Live analysis, whale order tape, multi-timeframe forecast radar, and automated Telegram alerts across <b>430+ IDR pairs</b> via Rust serverless APIs.<br /><br />
-      <sub><code>Rust</code> · <code>Tokio</code> · <code>React</code> · <code>TypeScript</code></sub><br /><br />
-      <a href="https://crypto-web-swart.vercel.app"><b>Live App ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/iiiikimii/CryptoWeb">Source</a>
+      <h4>🪙 IndodaxPulse</h4>
+      Real-time Indonesian crypto market tracker, screener, and automated Telegram alert app.<br /><br />
+      <a href="https://crypto-web-swart.vercel.app"><img src="https://img.shields.io/badge/Open_App-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Open IndodaxPulse" /></a>
+      <a href="https://github.com/iiiikimii/CryptoWeb"><img src="https://img.shields.io/badge/Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="CryptoWeb Code" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Prediksi Saham BEI</b> · <sub>IDX AI Forecasting</sub><br /><br />
-      Deep learning RNN forecasting &amp; technical confluence terminal covering <b>167 IDX stocks</b> for swing and intraday scalping, updated daily.<br /><br />
-      <sub><code>Python</code> · <code>TensorFlow</code> · <code>Node.js</code> · <code>Express</code></sub><br /><br />
-      <a href="https://prediksi-saham.vercel.app"><b>Live App ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/iiiikimii/Prediksi_Saham">Source</a>
+      <h4>📈 Prediksi Saham BEI</h4>
+      AI stock forecast &amp; chart dashboard covering 167 Indonesian stocks, updated daily.<br /><br />
+      <a href="https://prediksi-saham.vercel.app"><img src="https://img.shields.io/badge/Open_App-6366F1?style=flat-square&logo=vercel&logoColor=white" alt="Open Prediksi Saham" /></a>
+      <a href="https://github.com/iiiikimii/Prediksi_Saham"><img src="https://img.shields.io/badge/Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="Prediksi Saham Code" /></a>
     </td>
     <td width="50%" valign="top">
-      <b>kimi.dev</b> · <sub>Interactive CV &amp; Portfolio</sub><br /><br />
-      Swiss-editorial personal portfolio &amp; interactive CV backed by Rust serverless functions with real-time GitHub telemetry.<br /><br />
-      <sub><code>Rust</code> · <code>Axum</code> · <code>React</code> · <code>Vite</code></sub><br /><br />
-      <a href="https://web-porto-henna-eta.vercel.app"><b>Live App ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/iiiikimii/web-porto">Source</a>
+      <h4>🌐 kimi.dev Portfolio</h4>
+      Personal portfolio &amp; interactive CV synced automatically with my GitHub profile.<br /><br />
+      <a href="https://web-porto-henna-eta.vercel.app"><img src="https://img.shields.io/badge/Open_App-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Open kimi.dev" /></a>
+      <a href="https://github.com/iiiikimii/web-porto"><img src="https://img.shields.io/badge/Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="web-porto Code" /></a>
     </td>
   </tr>
 </table>
 
 ---
 
-### Real-World Delivery & Experience
+### 💼 Experience
 
-| Role | Partner / Organization | Delivered Impact |
-| :--- | :--- | :--- |
-| **Project Manager** | *SMPIT At-Taufiq Cimanggis* | Led delivery of a 5-role RBAC school asset & facility system (`479+` assets, handover manual & staff training) — *Private Repo* |
-| **Project Manager** | *SDIT At-Taufiq Cimanggis* | Directed a 5-role student discipline platform (`68` rules, WhatsApp Gateway alerts, `140+` automated tests) — *Private Repo* |
-| **Automation Developer** | *PT. Selawe Labs* | Built multi-account automation backend, React control panel & automated PDF client proof reporting |
+- **Project Manager — SMPIT At-Taufiq Cimanggis** · Led the build & handover of a school inventory and facility reporting web app (`479+` assets).
+- **Project Manager — SDIT At-Taufiq Cimanggis** · Directed a student discipline & parent WhatsApp notification platform (`68` school rules).
+- **Automation Developer — PT. Selawe Labs** · Built a multi-account social automation tool with automated PDF client reports.
 
 ---
 
-### Core Stack
+### 🛠️ Main Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | `Rust` · `TypeScript` · `JavaScript` · `Python` · `Java` · `Dart` · `PowerShell` |
-| **Web & Runtime** | `Next.js` · `React` · `Axum / Tokio` · `WebAssembly` · `Node.js` · `Express` · `Vue.js` · `Tailwind CSS` · `Flutter` |
-| **AI, Data & IoT** | `TensorFlow / Keras` · `MySQL` · `ESP32` · `MQTT` · `RFID RC522` · `Lightweight Charts` |
-| **Delivery & Tools** | `Vercel` · `Git & GitHub Actions` · `Telegram Bot` · `WhatsApp Gateway` · `Figma` |
-
----
-
-### Recently Updated
-
-<!-- RECENT_ACTIVITY:START -->
-| Repository | Language | Link | Updated |
-| :--- | :---: | :---: | :---: |
-| [**web-porto**](https://github.com/iiiikimii/web-porto) | `JavaScript` | [Live ↗](https://web-porto-henna-eta.vercel.app) | `2026-12-26` |
-| [**cobawebsewa**](https://github.com/iiiikimii/cobawebsewa) | `HTML` | Source | `2026-12-26` |
-| [**Prediksi_Saham**](https://github.com/iiiikimii/Prediksi_Saham) | `Jupyter Notebook` | [Live ↗](https://prediksi-saham.vercel.app) | `2026-12-25` |
-| [**cleanSSD**](https://github.com/iiiikimii/cleanSSD) | `PowerShell` | Source | `2026-12-22` |
-| [**CryptoWeb**](https://github.com/iiiikimii/CryptoWeb) | `TypeScript` | [Live ↗](https://crypto-web-swart.vercel.app) | `2026-12-22` |
-<!-- RECENT_ACTIVITY:END -->
+<p align="center">
+  <img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-1E293B?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Rust-1E293B?style=for-the-badge&logo=rust&logoColor=F97316" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Tailwind-1E293B?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/Vercel-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Figma-1E293B?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
+</p>
 
 ---
 
 <p align="center">
   <sub>
-    Open to internships, freelance projects, and engineering collaborations.<br />
-    <a href="https://web-porto-henna-eta.vercel.app"><b>kimi.dev</b></a> &nbsp;·&nbsp;
-    <a href="mailto:kimibashori2006@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/iiiikimii?tab=repositories"><b>All Repositories</b></a>
+    Looking to collaborate or hire? Visit <a href="https://web-porto-henna-eta.vercel.app"><b>kimi.dev</b></a> or reach out at <a href="mailto:kimibashori2006@gmail.com"><b>kimibashori2006@gmail.com</b></a>.
   </sub>
 </p>

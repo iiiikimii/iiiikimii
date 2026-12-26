@@ -52,7 +52,7 @@ async function main() {
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
     .slice(0, 5);
 
-  const badgeHtml = `  <img src="https://img.shields.io/badge/Repositories-${totalCount}_(${publicCount}_Public_%C2%B7_${PRIVATE_REPO_COUNT}_Private)-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repositories" />`;
+  const badgeHtml = `  <img src="https://img.shields.io/badge/Repositories-${totalCount}_(${publicCount}_Public_%C2%B7_${PRIVATE_REPO_COUNT}_Private)-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />`;
 
   const rows = recentRepos.map((repo) => {
     const lang = repo.language || "Multi";

@@ -1,72 +1,82 @@
-<svg width="1200" height="210" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kimi Bashori — Software Engineer and Project Manager">
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kimi Bashori — Software Developer and Project Manager">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090C12" />
-      <stop offset="60%" stop-color="#0E1420" />
-      <stop offset="100%" stop-color="#0C1926" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#0F2942" />
     </linearGradient>
 
-    <radialGradient id="softGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 40) rotate(145) scale(420 220)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 42) rotate(140) scale(430 230)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="dividerLine" x1="64" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 230) rotate(-25) scale(360 190)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent" x1="60" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
 
-    <pattern id="subtleGrid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.05" stroke-width="1" />
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
     </pattern>
 
-    <clipPath id="frameClip">
-      <rect x="0.5" y="0.5" width="1199" height="209" rx="14" />
+    <clipPath id="card">
+      <rect x="0.5" y="0.5" width="1199" height="239" rx="18" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#frameClip)">
-    <rect width="1200" height="210" fill="url(#bgGrad)" />
-    <rect width="1200" height="210" fill="url(#subtleGrid)" />
-    <rect width="1200" height="210" fill="url(#softGlow)">
-      <animate attributeName="opacity" values="0.75;1;0.75" dur="8s" repeatCount="indefinite" />
+  <g clip-path="url(#card)">
+    <rect width="1200" height="240" fill="url(#bg)" />
+    <rect width="1200" height="240" fill="url(#dots)" />
+    <rect width="1200" height="240" fill="url(#glowA)">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="8s" repeatCount="indefinite" />
     </rect>
+    <rect width="1200" height="240" fill="url(#glowB)" />
 
-    <!-- Subtle Eyebrow -->
-    <text x="64" y="54" fill="#94A3B8" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="2.2">
-      KIMI.DEV  ·  DEPOK, INDONESIA
-    </text>
-
-    <!-- Main Name -->
-    <text x="64" y="114" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.6">
-      Kimi Bashori
-    </text>
-
-    <!-- Hairline Accent -->
-    <rect x="64" y="130" width="320" height="1.5" fill="url(#dividerLine)" />
-
-    <!-- Role Subtitle -->
-    <text x="64" y="164" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" letter-spacing="0.2">
-      Informatics Student  ·  Full-Stack, Rust &amp; AI Builder  ·  Project Manager
-    </text>
-
-    <!-- Minimal Availability Indicator (Top Right) -->
-    <g transform="translate(888, 34)">
-      <rect width="248" height="30" rx="15" fill="#111827" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
-      <circle cx="18" cy="15" r="4" fill="#10B981">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    <!-- Left Content -->
+    <g transform="translate(60, 44)">
+      <rect width="196" height="26" rx="13" fill="#0F172A" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.3" />
+      <circle cx="16" cy="13" r="4" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite" />
       </circle>
-      <text x="32" y="19" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
-        Open to internships &amp; projects
+      <text x="29" y="17" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+        Open to Collaborations
       </text>
     </g>
 
-    <!-- Subtle Geometric Editorial Accent (Bottom Right) -->
-    <g opacity="0.22" stroke="#38BDF8" stroke-width="1">
-      <circle cx="1110" cy="170" r="72" />
-      <circle cx="1110" cy="170" r="44" />
+    <text x="60" y="130" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.8">
+      Kimi Bashori
+    </text>
+
+    <rect x="60" y="146" width="120" height="3" rx="1.5" fill="url(#accent)" />
+
+    <text x="60" y="182" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">
+      Software Developer &amp; Project Manager · Depok, Indonesia
+    </text>
+
+    <!-- Right Clean Trust Cards -->
+    <g transform="translate(760, 48)">
+      <!-- Card 1 -->
+      <rect x="0" y="0" width="180" height="66" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+      <text x="20" y="30" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">4 Live Apps</text>
+      <text x="20" y="50" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">Deployed on Vercel</text>
+
+      <!-- Card 2 -->
+      <rect x="196" y="0" width="184" height="66" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+      <text x="216" y="30" fill="#34D399" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">2 Schools</text>
+      <text x="216" y="50" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">Delivered as PM</text>
+
+      <!-- Card 3 (Wide bottom card) -->
+      <rect x="0" y="80" width="380" height="64" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+      <text x="20" y="108" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Gunadarma University · Informatics</text>
+      <text x="20" y="128" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">Full-Stack Web · AI Apps · Rust · IoT · kimi.dev</text>
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="14" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="18" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" />
 </svg>
