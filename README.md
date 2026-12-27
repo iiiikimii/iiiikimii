@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <!-- REPO_COUNT:START -->
-  <img src="https://img.shields.io/badge/Repositories-38_(34_Public_%C2%B7_4_Private)-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repositories-39_(35_Public_%C2%B7_4_Private)-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 <!-- REPO_COUNT:END -->
 </p>
 
